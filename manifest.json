@@ -6,5 +6,6 @@
 	"description": "Turn the selected lines into an entry in a base — the note lands in the base's folder with the properties its filters require.",
 	"author": "Herve Sliwa",
 	"authorUrl": "https://github.com/Novitcz",
+	"fundingUrl": "https://www.paypal.me/hervesliwa",
 	"isDesktopOnly": false
 }
