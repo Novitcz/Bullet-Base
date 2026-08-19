@@ -1,0 +1,10 @@
+{
+	"id": "bullet-base",
+	"name": "Bullet-base",
+	"version": "1.0.0",
+	"minAppVersion": "1.9.0",
+	"description": "Turn the selected lines into an entry in a base — the note lands in the base's folder with the properties its filters require.",
+	"author": "Herve Sliwa",
+	"authorUrl": "https://github.com/Novitcz",
+	"isDesktopOnly": false
+}

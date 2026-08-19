@@ -1,0 +1,27 @@
+{
+  "name": "bullet-base",
+  "version": "1.0.0",
+  "description": "Turn a selection into an entry in an Obsidian base.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "node esbuild.config.mjs test && node test/harness.cjs",
+    "deploy": "npm run build && node scripts/deploy.mjs",
+    "version": "node scripts/version-bump.mjs && git add manifest.json versions.json"
+  },
+  "keywords": [
+    "obsidian",
+    "bases",
+    "capture"
+  ],
+  "author": "Herve Sliwa",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "^1.9.0",
+    "typescript": "^5.4.0"
+  }
+}

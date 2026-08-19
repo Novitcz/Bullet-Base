@@ -1,0 +1,47 @@
+/* Bullet-base — prompt styling. Colors come from theme variables only. */
+
+.bb-modal .bb-base-input {
+	width: 100%;
+}
+
+.bb-modal .bb-preview {
+	margin: 0.75em 0 1em;
+	padding: 0.6em 0.75em;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	background-color: var(--background-secondary);
+}
+
+.bb-modal .bb-path {
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+	color: var(--text-normal);
+	word-break: break-all;
+}
+
+.bb-modal .bb-front {
+	margin: 0.5em 0 0;
+	padding: 0;
+	white-space: pre-wrap;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	background: none;
+}
+
+.bb-modal .bb-note {
+	margin-top: 0.4em;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+}
+
+.bb-modal .bb-problem {
+	margin-bottom: 0.4em;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-error);
+}
+
+.bb-suggest-path {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
